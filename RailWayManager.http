@@ -1,0 +1,6 @@
+@RailWayManager_HostAddress = http://localhost:5255
+
+GET {{RailWayManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
